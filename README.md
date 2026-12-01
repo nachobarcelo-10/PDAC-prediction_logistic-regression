@@ -57,4 +57,4 @@ python logistic_pancreas_models.py
 
 ## Nota
 
-El dataset no está incluido en este repositorio. Debe descargarse por separado y referenciarse en las rutas de configuración.
+El dataset está incluido en este repositorio como `Debernardi et al 2020 data (1).csv`. Aun así, debes ajustar las rutas de configuración de los scripts para que apunten correctamente a los archivos en tu entorno local.
