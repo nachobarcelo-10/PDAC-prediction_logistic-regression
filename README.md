@@ -1,4 +1,4 @@
-# PDAC Logistic Regression
+# Regresión logística para PDAC
 
 Proyecto con dos scripts para análisis exploratorio y modelado logístico orientado a detección de cáncer de páncreas (PDAC) usando el dataset **Debernardi et al 2020**.
 
